@@ -24,8 +24,10 @@ The dashboard helps music analysts, playlist managers, and marketing teams:
 **Artists** – Artist popularity, songs, albums, and performance  
 **Songs** – Song popularity, album distribution, and detailed analysis
 
-📁 Project Files
 
-- `.pbix` – Power BI dashboard
-- `.xlsx` – Dataset
-- `Screenshots/` – Dashboard page previews
+Some Screenshots 
+<img width="877" height="482" alt="image" src="https://github.com/user-attachments/assets/b607b0ca-f7af-400f-b2af-8f0fbe733133" />
+
+<img width="876" height="487" alt="image" src="https://github.com/user-attachments/assets/6821dcb4-d164-456f-86b4-7ca0100d71fb" />
+
+
